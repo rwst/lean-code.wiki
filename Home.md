@@ -11,8 +11,13 @@ Reason for page creation is the need to reduce the number of my starred Zulip po
     * Enumerative: https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/.28Unlabeled.29.20enumerative.20combinatorics
 * Special structures
     * `Zmod`: https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/rw.20in.20ZMOD
+    * `ENNReal`: https://leanprover.zulipchat.com/#narrow/stream/113489-new-members/topic/.E2.9C.94.20Trivial.20computation.20in.20ENNReal
+    * `ENat`: https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/Sum.20of.20.60ENat.60.20.28.60.E2.84.95.E2.88.9E.60.29
 * Tactics: https://seasawher.github.io/mathlib4-tactics/
     * Induction: https://leanprover.zulipchat.com/#narrow/stream/113489-new-members/topic/Simple.20induction.20proof.20as.20a.20newbie
+    * Goals: 
+        * https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/.E2.9C.94.20using.20a.20proven.20goal.20in.20another.20goal
+        * https://leanprover.zulipchat.com/#narrow/stream/113489-new-members/topic/.E2.9C.94.20Tactic.20for.20focusing.20on.20other.20goal
     * `match`: https://leanprover.zulipchat.com/#narrow/stream/270676-lean4/topic/Match.20pattern.20refutations
     * `rw`: 
         * https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/rw.20inside.20sum
@@ -22,6 +27,7 @@ Reason for page creation is the need to reduce the number of my starred Zulip po
     * `let`: https://leanprover.zulipchat.com/#narrow/stream/113489-new-members/topic/How.20to.20use.20let.3F
 * Other Leanprover
     * Optimizing imports: https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/.E2.9C.94.20my.20first.20lean.20program
+    * Philosophy: https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/Philosophy.3A.20single-purpose.20lemma
 * Metaprogramming
     * CAS operations: https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/Can.20automatic.20algebraic.20expansion.20be.20written.20in.20lean.204.3F
 * Programming in Lean
